@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What we offer | Great Outdoors Landscaping</title>
+<meta name="description" content="Services and maintenance packages for SW Portland homes, plus a maintenance request form.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="nav"><a href="index.html"><img src="images/logo.png" alt="Great Outdoors Landscaping"></a>
+<button id="toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<nav class="menu" id="menu" aria-label="Main">
+<a href="index.html">Home</a><a href="offer.html" aria-current="page">What we offer</a><a href="projects.html">Recent projects</a><a href="about.html">About</a><a href="blog.html">Blog</a><a class="btn" href="index.html#quote">Get a free quote</a></nav></div></header>
+<main>
+<section class="band-dark"><div class="wrap"><p class="eyebrow">What we offer</p><h1>Services and packages for your home</h1><p class="lead" style="max-width:680px">[Intro line about residential service in SW Portland.]</p></div></section>
+<section><div class="wrap"><h2>Services</h2><div class="grid"><div class="card"><h3>Lawn mowing &amp; blowing</h3><p>Keep your property looking clean, fresh, and well-maintained with dependable lawn mowing and cleanup services. We take pride in leaving your lawn neatly trimmed and all hard surfaces blown clean.</p></div>
+<div class="card"><h3>Yard cleanup</h3><p>Give your outdoor space a fresh start with thorough yard cleanup services. From removing leaves and debris to clearing overgrown areas, we work hard to restore your property's appearance and keep it looking its best.</p></div>
+<div class="card"><h3>Pruning / hedge trimming</h3><p>Maintain healthy plants and a polished landscape with professional pruning and hedge trimming. We carefully shape and trim shrubs, hedges, and plants to improve their appearance, encourage healthy growth, and keep your property looking neat.</p></div>
+<div class="card"><h3>Irrigation work</h3><p>Keep your landscape healthy and properly watered with irrigation installation, repairs, and adjustments. We work with you to identify your property's watering needs and develop practical solutions to keep your irrigation system working efficiently.</p></div>
+<div class="card"><h3>Large landscaping projects</h3><p>Transform your outdoor space with landscaping projects designed around your vision, needs, and budget. From redesigning existing landscapes to creating entirely new outdoor spaces, we work closely with you throughout the process to bring your ideas to life.</p></div></div></div></section>
+<section class="band-white"><div class="wrap"><h2>Packages</h2><div class="grid"><div class="card"><h3>Spring Yard Reset</h3><ul><li>Spring cleanup</li><li>Moss removal</li><li>Bed cleanup</li><li>Shrub trimming</li><li>Irrigation checks</li><li>Mulch/bark</li><li>First mowing</li></ul><p class="best">Best for: homeowners who want their property cleaned up, refreshed, and ready for the growing season.</p><p><strong>Request a quote</strong></p></div>
+<div class="card"><h3>Summer Property Maintenance</h3><ul><li>Mowing</li><li>Edging</li><li>Trimming</li><li>Weed control</li><li>Irrigation checks</li><li>Pressure washing</li></ul><p class="best">Best for: homeowners who want their property consistently maintained and looking good throughout summer.</p><p><strong>Request a quote</strong></p></div>
+<div class="card"><h3>Fall Property Reset</h3><ul><li>Leaf cleanup</li><li>Shrub trimming</li><li>Final mowing</li><li>Bed cleanup</li><li>Hauling</li></ul><p class="best">Best for: homeowners who want to prepare for winter and prevent leaves, debris, and overgrowth from accumulating.</p><p><strong>Request a quote</strong></p></div>
+<div class="card"><h3>Exterior Cleanup</h3><ul><li>Driveway pressure washing</li><li>Walkway</li><li>Patio</li><li>Fence/deck</li><li>Exterior hardscape</li></ul><p class="best">Best for: homeowners who want to clean and refresh the hard surfaces around their home.</p><p><strong>Request a quote</strong></p></div></div></div></section>
+<section class="band-cream" id="schedule"><div class="wrap"><h2>Request maintenance</h2><div class="notice">Requests are not confirmed until Great Outdoors Landscaping confirms your date and time with you.</div><div class="hours"><strong>Winter hours:</strong> Saturday &amp; Sunday. Time slots: contact for details. Book up to 3 weeks ahead. We confirm requests within 2 days.</div>
+<form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" style="max-width:640px"><input type="hidden" name="_subject" value="New maintenance request"><input class="hp" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+<label for="s1">Package or service</label><select id="s1" name="service" required><option value="">Select one</option><option>Spring Yard Reset</option><option>Summer Property Maintenance</option><option>Fall Property Reset</option><option>Exterior Cleanup</option><option>Lawn mowing &amp; blowing</option><option>Yard cleanup</option><option>Pruning / hedge trimming</option><option>Irrigation work</option><option>Large landscaping project</option></select>
+<label for="s2">Preferred date (Saturday or Sunday)</label><input id="s2" name="date" type="date" required>
+<label for="s3">Preferred time</label><select id="s3" name="time"><option>Contact me for details</option><option>Morning</option><option>Afternoon</option></select>
+<label for="s4">Name</label><input id="s4" name="name" required autocomplete="name"><label for="s5">Phone</label><input id="s5" name="phone" type="tel" required autocomplete="tel"><label for="s7">Email</label><input id="s7" name="email" type="email" required autocomplete="email"><label for="s6">Address in SW Portland</label><input id="s6" name="address" required autocomplete="street-address">
+<button class="btn" type="submit">Request this date</button></form></div></section>
+</main>
+<footer><div class="wrap"><div><strong>Great Outdoors Landscaping</strong><br>Residential landscaping in SW Portland<br>Established 2026 &nbsp;|&nbsp; Insured</div>
+<div><a href="tel:6269404391">626-940-4391</a><br><a href="mailto:greatoutdoorsorlandscaping@gmail.com">greatoutdoorsorlandscaping@gmail.com</a></div></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
